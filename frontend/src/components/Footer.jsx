@@ -76,6 +76,7 @@ className="mt-16 pb-10"
     }}
   >
     © 2026 KrishakMitram AI. All rights reserved by Sajida Quraishi
+     </p>
 </motion.footer>
 
 
