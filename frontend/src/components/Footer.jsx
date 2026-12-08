@@ -75,8 +75,7 @@ className="mt-16 pb-10"
       letterSpacing: "0.3px",
     }}
   >
-    © 2026 KrishakMitram AI. All rights reserved by MD SAHID RAZA,Y VARUN, ARYAN JAISWAL.
-  </p>
+    © 2026 KrishakMitram AI. All rights reserved by Sajida Quraishi
 </motion.footer>
 
 
