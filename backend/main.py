@@ -119,7 +119,7 @@ def preprocess_image(image_bytes: bytes) -> np.ndarray:
         raise HTTPException(status_code=400, detail=f"Invalid image file: {exc}")
 
     img = img.resize(IMAGE_SIZE, Image.LANCZOS)
-    arr = np.array(img, dtype=np.float32) / 255.0   # Normalize to [0, 1]
+    arr = np.array(img, dtype=np.float32)  # Normalize to [0, 1]
     return np.expand_dims(arr, axis=0)               
 
 
